@@ -1,0 +1,7 @@
+.idea
+.log
+__pycache__
+*.log
+.vscode
+.mypy_cache
+.pytest_cache
